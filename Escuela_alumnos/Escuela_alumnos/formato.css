@@ -1,0 +1,208 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap');
+
+html {
+    font-family: "Montserrat";
+    background-color: #ffffff;
+    font-size: 16px;
+    color: #666666;
+}/*El HTML es igual al body*/
+
+h1,h2,h3,h4,h5,h6{
+    color: #222222;
+}
+
+.contenido{
+    display: block;
+    max-width: 1600px;
+    margin: 0 auto;
+}
+
+#logo{
+    font-size: 40px;
+}
+#inicio{
+    background-color: #eff7ed;
+    padding: 20px 10%;
+    border-radius: 100px;
+}
+
+#inicio h3{
+    color: #97ba7d;
+    margin-bottom: 20px;
+}
+
+#inicio-contenido{
+    display: flex;
+    justify-content: space-between;
+}
+
+#inicio-contenido h2{
+font-size: 80px;
+line-height: 1.4 ;
+}/*line-height= interlineado de word*/
+
+#inicio-contenido p{
+    font-size: 24px;
+    line-height: 1.8;
+    width: 80%;
+}
+
+.boton{
+    text-decoration: none;
+    color: #ffffff;
+    font-size: 18px;
+    background-color: #97ba97;
+    padding: 16px 36px;
+    border-radius: 5px;
+    font-weight: bold;
+    margin-right: 18px;
+}/*Negritas = font-weight bold // para recorrer a la derecha es el margin-right*/
+
+#aprende-mas{
+    background-color: transparent;
+    border: 2px solid #97ba7d;
+    color: #97ba7d;
+}
+
+#inicio-botones{
+    margin-bottom: 30px;
+}
+
+#cards{
+    margin: 100px auto;
+    display: flex;
+    justify-content: space-between;
+
+}
+
+.card{
+    background-color: #ffffff;
+    border-radius: 10px;
+    width: 30%;
+    height: 370px;
+    padding: 40px;
+    margin-right: 16px;
+    box-shadow: 0 0 15px rgba(0,0,0,0.1);
+}
+
+.card-img{
+    width: 20%;
+    border-radius: 10px;
+}
+
+.card-titulo{
+    font-size: 24px;
+}
+
+.card-separador{
+    border: 1px solid #e64040;
+    width: 20%;
+    margin: 24px 0; 
+}
+
+.card-contenido{
+    font-size: 20px;
+    line-height: 1.8;
+}
+
+.separador{
+    border: 4px solid #ed4040;
+    width: 20%;
+    margin: 32px 0;
+}
+
+#conocenos{
+    margin: 1020px auto;
+    display: flex;
+    justify-content: space-between;
+}
+
+#conocenos-img{
+    padding: 30px;
+    background-color: #cfe4e6;
+    border-radius: 16px;
+    margin-right: 80px;
+}
+
+#conocenos-contenido h2{
+    font-size: 50px;
+}
+#conocenos-contenido p{
+    color: #666666;
+    margin-bottom: 24px;
+    line-height: 1.5;
+    font-size: 20px;
+}
+
+.aprende-mas{
+    text-decoration: none;
+    margin-top: 40px;
+    display: block;
+    font-size: 20px;
+    font-weight: bold;
+    color: #95ba70;
+}
+
+#aprobado{
+    margin: 100px auto;
+    display: flex;
+    justify-content: space-between;
+}
+
+#aprobado-img{
+    padding: 30px;
+    border-radius: 16px;
+    margin-left: 80px;
+}
+
+#aprobado-contenido h2{
+    font-size: 50px;
+}
+
+#aprobado-contenido p{
+    color: #666666;
+    line-height: 1.5;
+    margin-bottom: 24px;
+    font-size: 20px;
+}
+
+
+footer{
+    padding: 16px;
+    background-color: #fafafa;
+}
+footer .contenido{
+    display: flex;
+    justify-content: space-between;
+    align-items: end;
+}
+
+.footer-contacto{
+    display: flex;
+    flex-direction: column;
+}/*flex-direction: acomoda la info en columnas*/
+
+.footer-contacto h2{
+    font-size: 50px;
+}
+.footer-contacto a{
+    text-decoration: none;
+    color: #96bb7c;
+    display: block;
+    margin-bottom: 16px;
+}
+
+.footer-contacto i{
+    width: 20px;
+    text-align: center;
+    margin-right: 5px;
+}
+
+.footer-redes{
+    display: flex;
+}
+.footer-redes i{
+    font-size: 40px;
+    color: #96bb7c;
+    margin-right: 20px;
+}
